@@ -1,6 +1,26 @@
+# Website information
 title: "Bitbrew + co"
 description: "Build your dream coffee shop, one cup at a time."
-theme: jekyll-theme-minimal
 lang: en-GB
+
+# Website address
 url: "https://rosscomt.github.io"
 baseurl: ""
+
+# Appearance
+theme: jekyll-theme-minimal
+show_downloads: false
+
+# Markdown configuration
+markdown: kramdown
+
+# Default page layout
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+# Files excluded from the website build
+exclude:
+  - README.md
