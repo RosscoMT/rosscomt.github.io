@@ -1,10 +1,13 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport"
           content="width=device-width, initial-scale=1">
+
+    <meta name="description"
+          content="Bitbrew + co - Build your dream coffee shop, one cup at a time.">
 
     <title>Bitbrew + co</title>
 
@@ -33,11 +36,17 @@
 
         a {
             color: #79523b;
-            text-decoration: none;
+            text-decoration: underline;
+            text-underline-offset: 3px;
         }
 
         a:hover {
-            text-decoration: underline;
+            color: #3d3028;
+        }
+
+        a:focus-visible {
+            outline: 2px solid #79523b;
+            outline-offset: 4px;
         }
 
         footer {
@@ -45,7 +54,17 @@
             padding-top: 20px;
             border-top: 1px solid #ded5ca;
             font-size: 13px;
-            color: #897b70;
+            color: #75685e;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                margin: 40px auto;
+            }
+
+            h1 {
+                font-size: 36px;
+            }
         }
     </style>
 </head>
@@ -64,27 +83,52 @@
             your very own café.
         </p>
 
-        <h2>Privacy &amp; Legal</h2>
+        <section aria-labelledby="privacy-heading">
 
-        <p>
-            <a href="/bitbrew/privacy/">
-                Privacy Policy
-            </a>
-        </p>
+            <h2 id="privacy-heading">Privacy &amp; Legal</h2>
 
-        <p>
-            <a href="/bitbrew/retention/">
-                Data Retention Policy
-            </a>
-        </p>
+            <p>
+                <a href="/bitbrew/privacy/">
+                    Privacy Policy
+                </a>
+            </p>
 
-        <h2>Support</h2>
+            <p>
+                <a href="/bitbrew/retention/">
+                    Data Retention Policy
+                </a>
+            </p>
 
-        <p>
-            <a href="/bitbrew/support/">
-                Customer Support
-            </a>
-        </p>
+            <p>
+                <a href="/bitbrew/complaints/">
+                    Data Protection Complaints Procedure
+                </a>
+            </p>
+
+        </section>
+
+        <section aria-labelledby="support-heading">
+
+            <h2 id="support-heading">Support</h2>
+
+            <p>
+                Need a little help with Bitbrew + co?
+                We're happy to hear from you.
+            </p>
+
+            <p>
+                <a href="/bitbrew/support/">
+                    Customer Support
+                </a>
+            </p>
+
+            <p>
+                <a href="mailto:bitbrewco@outlook.com">
+                    bitbrewco@outlook.com
+                </a>
+            </p>
+
+        </section>
     </main>
 
     <footer>
