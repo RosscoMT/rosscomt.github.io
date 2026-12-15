@@ -2,6 +2,7 @@
 layout: default
 title: "Data Retention Policy"
 permalink: /bitbrew/retention/
+noindex: true
 ---
 
 # Bitbrew + co
