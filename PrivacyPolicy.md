@@ -35,7 +35,17 @@ bitbrewco@outlook.com
 
 We collect or use the following information to **provide services and goods, including delivery**:
 
-- Website user information (including user journeys and cookie tracking)
+- Website usage information, where applicable.
+- Application installation identifiers and associated authentication tokens.
+- Application identifiers, version and configuration information.
+- Device and operating system information, country, language and time zone.
+- Application usage events and session information, subject to consent.
+- Crash reports and technical diagnostic information, subject to consent.
+- Customer support correspondence.
+
+Bitbrew + co uses Google Firebase Remote Config to deliver configuration updates, refine gameplay balancing and address technical issues without requiring an application update. Remote Config and Firebase Installations may process installation identifiers and associated tokens, application identifiers and version, operating system information, country, language and time zone when configuration is requested. Operational configuration is separate from optional analytics and crash reporting.
+
+Optional analytics and diagnostic preferences can be changed in the game's privacy settings. Declining optional collection does not prevent you from playing the game.
 
 ## Lawful bases and data protection rights
 
@@ -73,13 +83,18 @@ Our lawful bases for collecting or using personal information to **provide servi
 
   - Our legitimate interests are to maintain the stability, security and reliability of Bitbrew + co and provide players with a safe and reliable gaming experience. Where necessary, we process limited personal information to investigate technical issues, resolve software defects, prevent misuse and maintain the functionality of the game. This processing benefits players by reducing technical problems, improving reliability and maintaining the quality of the service. We aim to minimise the impact on players’ privacy by limiting the information collected to what is necessary for these purposes, applying appropriate security measures and limiting data retention. Personal information is not used for targeted advertising, advertising-related tracking or sold to third parties. Optional gameplay analytics and non-essential diagnostic data are handled separately on the basis of consent. Players can decline or withdraw their consent without affecting their ability to play the game.
 
+<!-- REVIEW BEFORE PUBLICATION: Confirm the lawful basis and applicable PECR exception (or consent requirement) for Remote Config and Firebase Installations. If the assessment supports legitimate interests, add: Our legitimate interests also include maintaining and refining game configuration, addressing software issues and improving gameplay balancing through remote configuration updates. -->
+
 For more information on our use of legitimate interests as a lawful basis you can contact us using the contact details set out above.
 
 ## Where we get personal information from
 
 - Directly from you
+- Automatically from the application and your device when using the services described above.
 
 ## How long we keep information
+
+<!-- REVIEW BEFORE PUBLICATION: Update the linked retention schedule for Remote Config and remove unused Performance Monitoring entries. -->
 
 For information on how long we keep personal information, see our retention schedule at https://rosscomt.github.io/bitbrew/retention/
 
@@ -89,7 +104,19 @@ For information on how long we keep personal information, see our retention sche
 
 **Google (Firebase and Google Analytics for Firebase)**
 
-This data processor does the following activities for us: Google Firebase provides application analytics, crash reporting, performance monitoring, application session monitoring and application installation identification services for Bitbrew + co. These services help us understand how the game is used, identify technical issues, investigate application crashes, monitor performance and improve the overall quality, stability and reliability of the game. Information processed may include application installation identifiers, device and operating system information, application usage events, session information and technical diagnostic data. Optional analytics and diagnostic information is collected subject to the player’s consent and privacy preferences. Information is retained in accordance with our Data Retention Policy and the applicable service-specific retention and deletion procedures. These services are not used by us for targeted advertising or advertising-related tracking.
+This data processor does the following activities for us:
+
+Google Firebase provides application analytics, crash reporting, application session monitoring, remote configuration and application installation identification services for Bitbrew + co.
+
+These services help us understand how the game is used, identify technical issues, investigate application crashes, deliver configuration updates, refine gameplay balancing and improve the overall quality, stability and reliability of the game.
+
+Information processed may include application installation identifiers and associated tokens, application identifiers and version, device and operating system information, country, language, time zone, application usage events, session information and technical diagnostic data.
+
+Optional analytics and diagnostic information is collected subject to the player's consent and privacy preferences.
+
+Information is retained in accordance with our Data Retention Policy and the applicable service-specific retention and deletion procedures.
+
+These services are not used by us for targeted advertising or advertising-related tracking.
 
 ### Others we share personal information with
 
@@ -99,11 +126,13 @@ This data processor does the following activities for us: Google Firebase provid
 
 ## Sharing information outside the UK
 
+<!-- REVIEW BEFORE PUBLICATION: Existing transfer declarations preserved from the original notice; confirm contracting entity, onward recipients and applicable safeguards. -->
+
 Where necessary, we will transfer personal information outside of the UK. When doing so, we comply with the UK GDPR, making sure appropriate safeguards are in place.
 
 **Organisation name:** Google LLC (Google Firebase)
 
-**Category of recipient:** Cloud-based application analytics, crash reporting, performance monitoring and technical infrastructure service provider.
+**Category of recipient:** Cloud-based application analytics, crash reporting, remote configuration and technical infrastructure service provider.
 
 **Country the personal information is sent to:** United States of America
 
